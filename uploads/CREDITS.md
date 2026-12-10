@@ -1,0 +1,17 @@
+# Image credits (Wikimedia Commons)
+- paneer-tikka.jpg — File:Paneer Tikka Shashlik PK012.jpg — CC BY-SA 4.0 — <a href="//commons.wikimedia.org/w/index.php?title=User:PallaviKhale&amp;action=
+- spring-rolls.jpg — File:Vegetable spring rolls - Siam Thai Restaurant - Regina (30194565608).jpg — CC BY-SA 2.0 — <a rel="nofollow" class="external text" href="https://www.flickr.com/people/5454
+- butter-paneer.jpg — File:Paneer butter masala 2.jpg — CC BY-SA 4.0 — Gannu03
+- veg-biryani.jpg — File:Vegetable Biryani IMG 001.jpg — CC BY-SA 4.0 — Phadk
+- dal-tadka.jpg — File:Dal tadka and naan.jpg — CC BY-SA 4.0 — <a href="//commons.wikimedia.org/w/index.php?title=User:Wind_Hashira&amp;action=
+- veg-burger.jpg — File:Fancy Veggie Burger and Fries - Joe's Burger House 2024-07-07.jpg — CC0 — A
+- pizza.jpg — File:Margherita Originale.JPG — CC BY-SA 3.0 — <a href="//commons.wikimedia.org/w/index.php?title=User:Mario56&amp;action=edit&
+- fries.jpg — File:Cajun fries from Popeyes Louisiana Kitchen, Stratford, Ontario, 2025-08-04.jpg — CC BY-SA 4.0 — <a href="//commons.wikimedia.org/wiki/User:Crisco_1492" title="User:Crisco 1492"
+- gulab-jamun.jpg — File:Two Gulab Jamun in a plate 01.jpg — CC BY-SA 4.0 — <a href="//commons.wikimedia.org/wiki/User:Suyash.dwivedi" title="User:Suyash.dw
+- brownie.jpg — File:Brownie IMG 001.jpg — CC BY-SA 4.0 — Phadk
+- chai.jpg — File:Masala Chai.JPG — Public domain — M
+- cold-coffee.jpg — File:Iced White Mocha in a Glass Jug.jpg — CC BY 2.0 — <a rel="nofollow" class="external text" href="https://www.flickr.com/people/7566
+- chicken-tikka.jpg — File:Line tikka.jpg — CC0 — <a href="//commons.wikimedia.org/w/index.php?title=User:ReshmaNazeerhussain&amp;
+- chicken-biryani.jpg — File:A home made plate of mutton biryani served with chicken kassa cooked in the bengali style.jpg — CC BY-SA 4.0 — <a href="//commons.wikimedia.org/wiki/User:Subhrajyoti07" title="User:Subhrajyot
+- chicken-burger.jpg — File:Chargrilled Chicken Burger - Leon.jpg — CC0 — A
+- egg-roll.jpg — File:Egg pork roll - self innovative - self made - Kolkata- west bengal -DSC0104.jpg — CC BY-SA 4.0 — <a href="//commons.wikimedia.org/w/index.php?title=User:Krishnendu84&amp;action=
